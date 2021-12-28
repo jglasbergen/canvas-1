@@ -1,0 +1,19 @@
+:root {
+  /* Bepaal overall margin */
+  --overall-margin: 0px;
+  /* Bepaal hoogte, breedte en border-radius voor de stoepen in de vier hoeken */
+  --pavement-height: calc(100vh * 0.33);
+  --pavement-width: calc((100vw - var(--pavement-height)) / 2.1);
+  --pavement-border-radius: 70px;
+  --nz-road-heigth: 100vh;
+  --nz-road-width: calc(
+    100vw + var(--pavement-border-radius) / 2 - var(--pavement-width) * 2
+  );
+  --nz-road-offset: calc(100vw / 2 - (var(--nz-road-width) / 2));
+  --ow-road-heigth: calc(
+    100vh + var(--pavement-border-radius) / 2 - var(--pavement-height) * 2
+  );
+  --ow-road-width: 100vw;
+  --ow-road-offset: calc(100vh / 2 - (var(--ow-road-heigth) / 2));
+  --ow-road-bottom: calc(100vh / 2 - var(--ow-road-heigth));
+}

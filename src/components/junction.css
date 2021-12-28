@@ -1,0 +1,69 @@
+@import "meassures.css";
+.body {
+    margin: var(--overall-margin);
+}
+
+.background {
+    margin: var(--overall-margin);
+    background-image: url("http://localhost:3000/assets/asphalt.jpg");
+    min-height: 100vh;
+    min-width: 100vh;
+}
+
+.pavement {
+    margin: var(--overall-margin);
+    background-image: url("http://localhost:3000/assets/pavement.jpg");
+    position: absolute;
+    width: var(--pavement-width);
+    height: var(--pavement-height);
+    z-index: 10;
+}
+
+.pavement.pos-nw {
+    border-bottom-right-radius: var(--pavement-border-radius);
+    top: 0px;
+    left: 0;
+}
+
+.pavement.pos-no {
+    border-bottom-left-radius: var(--pavement-border-radius);
+    top: 0px;
+    right: 0;
+}
+
+.pavement.pos-zo {
+    border-top-left-radius: var(--pavement-border-radius);
+    bottom: 0px;
+    right: 0;
+}
+
+.pavement.pos-zw {
+    border-top-right-radius: var(--pavement-border-radius);
+    bottom: 0;
+    left: 0;
+}
+
+.nz-road {
+    position: absolute;
+    background-image: url("http://localhost:3000/assets/nz-safe-line.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    height: var(--nz-road-heigth);
+    width: var(--nz-road-width);
+    top: 0px;
+    left: var(--nz-road-offset);
+    color: white;
+}
+
+.ow-road {
+    position: absolute;
+    background-image: url("http://localhost:3000/assets/ow-safe-line.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    height: var(--ow-road-heigth);
+    width: var(--ow-road-width);
+    top: var(--ow-road-offset);
+    left: 0px;
+    text-align: center;
+    color: white;
+}

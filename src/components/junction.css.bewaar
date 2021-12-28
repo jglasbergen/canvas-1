@@ -1,0 +1,64 @@
+.background {
+  /* background-color: #282c34; */
+  /* background-image: url("http://localhost:3000/assets/asphalt.jpg"); */
+  color: white;
+  font-size: calc(10px + 2vmin);
+  min-height: 100vh;
+  min-width: 100vh;
+  margin: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  /*  align-items: center;
+  justify-content: center; */
+}
+
+.pavement {
+  /* background-image: url("http://localhost:3000/assets/pavement.jpg"); */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  /* flex: auto; */
+  margin: 0px;
+  min-width: 40vw;
+  min-height: 25vh;
+}
+.pavement.pos-nw {
+  flex: 50%;
+  width: 125px;
+  height: 125px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("http://localhost:3000/assets/pavement.jpg");
+  background-repeat: no-repeat;
+}
+
+.pavement.pos-no {
+  width: 125px;
+  height: 125px;
+  flex: 50%;
+  text-align: right;
+  top: 0;
+  right: 0%;
+  background-image: url("http://localhost:3000/assets/pavement.jpg");
+  background-repeat: no-repeat;
+}
+.pavement.pos-zw {
+  /* min-width: 40vw;
+  min-height: 25vh;
+  position: fixed; */
+  flex: 50%;
+}
+.pavement.pos-zo {
+  /* min-width: 40vw;
+  min-height: 25vh;
+  position: fixed; */
+  flex: 50%;
+  text-align: right;
+}
+
+.ow-road {
+  background-color: blue;
+}
+.nz-road {
+  background-color: blue;
+}

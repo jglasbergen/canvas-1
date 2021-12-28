@@ -1,0 +1,21 @@
+@import '../meassures.css';
+.toyota-prius {
+    background-image: url("http://localhost:3000/assets/toyota-prius.png");
+    /* background-position: center; */
+    /* bottom: var(--ow-road-bottom);
+    right: 0; */
+    background-size: 200px 76px;
+    background-repeat: no-repeat;
+    z-index: 10;
+    background-color: white;
+}
+
+svg {
+    /* background-color: white; */
+    transition: 0.5s;
+}
+
+
+/* svg:hover {
+    transform: translate(-1900px, 0px);
+} */

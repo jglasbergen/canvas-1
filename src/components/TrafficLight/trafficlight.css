@@ -1,0 +1,82 @@
+#trafficTop {
+    background-color: black;
+    width: 10px;
+    height: 70px;
+    margin-left: 82px;
+}
+
+#container {
+    background-color: black;
+    /* width: 56px;
+    height: 178px; */
+    padding: 7px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+#container.left-up {
+    width: 56px;
+    height: 178px;
+    margin-left: auto;
+    margin-top: 130px;
+    margin-right: 50px;
+}
+
+#container.right-up {
+    width: 178px;
+    height: 56px;
+    margin-left: 50px;
+    margin-top: 250px;
+    display: flex;
+}
+
+#container.right-under {
+    width: 56px;
+    height: 178px;
+    margin-left: 50px;
+}
+
+#container.left-under {
+    width: 178px;
+    height: 56px;
+    margin-left: auto;
+    margin-right: 50px;
+    display: flex;
+}
+
+.light {
+    width: 50px;
+    height: 50px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.light.red {
+    background-color: rgba(112, 128, 144, 0.4);
+}
+
+.light.yellow {
+    background-color: rgba(112, 128, 144, 0.4);
+}
+
+.light.green {
+    background-color: rgba(112, 128, 144, 0.4);
+}
+
+.light.red.selected {
+    background-color: red;
+}
+
+.light.yellow.selected {
+    background-color: yellow;
+}
+
+.light.green.selected {
+    background-color: lightgreen;
+}
+
+.light.selected {
+    box-shadow: #F8FFCC 0px 0px 50px 20px;
+}
