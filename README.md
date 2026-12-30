@@ -42,3 +42,14 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+
+sudo systemctl stop displaylink-manager && sudo systemctl start displaylink-manager
+
+jaapglasb@gmail.com
+hB3#8Gq5bEimdamC
+Kji4D39R44ry?iys
+
+
+
+

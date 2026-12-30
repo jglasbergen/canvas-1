@@ -5,7 +5,7 @@ import "./junction.css";
 import Pavement from "./road-elements/pavement";
 import Nzroad from "./road-elements/nz-road";
 import Owroad from "./road-elements/ow-road";
-import Prius from "./cars/prius";
+// import Prius from "./cars/prius";
 
 const STATE_1 = { ewgroup: "red", grayCode: "0001", nsgroup: "green" };
 const STATE_2 = { ewgroup: "red", grayCode: "0011", nsgroup: "yellow" };
@@ -66,9 +66,9 @@ class Junction extends Component {
     let endXCoord = -1900;
     let xPos = 0;
     let yPos = this.state.yCoord;
-    for (xPos = newXCoord; xPos > endXCoord; xPos -= 10) {
-      return <Prius xCoord={xPos} yCoord={yPos} />;
-    }
+    // for (xPos = newXCoord; xPos > endXCoord; xPos -= 10) {
+    //   return <Prius xCoord={xPos} yCoord={yPos} />;
+    // }
   }
 
   render() {

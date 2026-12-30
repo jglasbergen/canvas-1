@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { TweenLite } from "gsap/TweenMax";
+import { gasp } from "gsap";
 import "./prius.css";
 
 class Prius extends Component {
@@ -24,7 +24,8 @@ class Prius extends Component {
     let endYCoord = this.props.yCoord;
     let xCoord = 0;
     for (xCoord = startXCoord; xCoord > endXCoord; xCoord = xCoord - 10)
-      this.myTween = TweenLite.to(this.myElement, 1, {
+      // this.myTween = 
+      gsap.to(this.myElement, 1, {
         x: xCoord,
         y: endYCoord,
         delay: 1
